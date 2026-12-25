@@ -1,0 +1,8 @@
+{
+  "version": "2026.12.25",
+  "asset": "catalog.db.gz",
+  "sha256": "THAY_MA_SHA256_CUA_FILE_CATALOG_DB_GZ",
+  "totalApps": 235453,
+  "schema": "sqlite-fts5-v1",
+  "channels": ["stable", "beta"]
+}
