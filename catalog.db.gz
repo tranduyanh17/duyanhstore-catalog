@@ -1,0 +1,9 @@
+duyanhstore-catalog/
+├── build_fts_catalog.py
+├── apps_source.json                      # File nguồn đầu vào (hoặc tải từ script/CI)
+├── .github/
+│   └── workflows/
+│       └── build-catalog.yml
+└── release_assets/                       # Nên thêm vào .gitignore
+    ├── catalog.db.gz                     # Upload lên Release tag: catalog-latest
+    └── manifest.json                     # Upload lên Release tag: catalog-latest
